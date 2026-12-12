@@ -1901,3 +1901,15 @@ img {
     margin-bottom: .7em;
   }
 }
+
+/* Tablets: long titles ("Transmissions", "Bringing People Together") would
+   run off screen at the full 130px, so they scale with the window, keeping
+   the same overlapping lines as desktop (60px on 130px) */
+@media screen and (min-width: 480px) and (max-width: 991px) {
+  .p-h1.p-h1-long {
+    margin-top: 0;
+    padding-top: max(.75em, 80px);
+    font-size: 11vw;
+    line-height: .46em;
+  }
+}
